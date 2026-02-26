@@ -1,0 +1,12 @@
+{
+  "name": "hashmap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jay Gosai",
+  "license": "ISC",
+  "description": "This project is part of The Odin Project - Full Stack JavaScript curriculum."
+}
